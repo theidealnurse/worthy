@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Worthy</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>Worthy 💰</h1>
+    <p class="subtitle">Price your work with confidence</p>
+
+    <select id="type">
+      <option value="product">Product</option>
+      <option value="service">Service</option>
+    </select>
+
+    <input id="offering" placeholder="What are you offering?" />
+
+    <input id="cost" placeholder="Cost of production (₦ optional)" />
+
+    <div class="row">
+  <select id="effort">
+    <option value="low">Low effort</option>
+    <option value="medium">Medium effort</option>
+    <option value="high">High effort</option>
+  </select>
+
+  <select id="level">
+    <option value="beginner">Beginner</option>
+    <option value="intermediate">Intermediate</option>
+    <option value="expert">Expert</option>
+  </select>
+</div>
+
+    <label class="label">Pricing stance</label>
+    <div class="stance-buttons">
+      <button type="button" onclick="setStance('conservative', this)">Conservative</button>
+      <button type="button" onclick="setStance('balanced', this)" class="active">Balanced</button>
+      <button type="button" onclick="setStance('premium', this)">Premium</button>
+    </div>
+
+    <input type="hidden" id="stance" value="balanced">
+
+    <button class="primary-btn" onclick="calculate()">Calculate Price</button>
+
+    <textarea id="output" class="output" rows="6" disabled placeholder="Your price suggestion will appear here..."></textarea>
+    <p class="powered">A <strong>Teeta OS</strong> product ✨</p>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
